@@ -20,21 +20,6 @@ public class CirculoTest {
     public CirculoTest() {
     }
 
-    @org.junit.jupiter.api.BeforeAll
-    public static void setUpClass() throws Exception {
-    }
-
-    @org.junit.jupiter.api.AfterAll
-    public static void tearDownClass() throws Exception {
-    }
-
-    @org.junit.jupiter.api.BeforeEach
-    public void setUp() throws Exception {
-    }
-
-    @org.junit.jupiter.api.AfterEach
-    public void tearDown() throws Exception {
-    }
     
     @BeforeAll
     public static void setUpClass() {
@@ -51,6 +36,18 @@ public class CirculoTest {
     @AfterEach
     public void tearDown() {
     }
+    
+    // a) Constructor vacío
+    @Test
+    public void testConstructorVacio() {
+        // 1. Se crea un objeto usando el constructor vacío.
+        Circulo c = new Circulo();
+        
+        // 2. Se comprueba que el radio es 0. 
+       
+        assertEquals(0.0, c.getRadio(), 0.0); 
+    }
+    
 
     /**
      * Test of calcularArea method, of class Circulo.
