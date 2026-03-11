@@ -62,6 +62,16 @@ public class CirculoTest {
         assertEquals(resultadoEsperado, resultadoReal, 0.0);
     }
     
+    //c) metodo setRadio
+    @Test
+    public void testSetRadio() {
+
+        Circulo c = new Circulo(2.5);       
+
+        c.setRadio(5.0);
+        
+        assertEquals(5.0, c.getRadio(), 0.0);
+    }
     
     
 }
