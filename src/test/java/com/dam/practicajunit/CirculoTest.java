@@ -48,86 +48,20 @@ public class CirculoTest {
         assertEquals(0.0, c.getRadio(), 0.0); 
     }
     
-
-    /**
-     * Test of calcularArea method, of class Circulo.
-     */
-    @org.junit.jupiter.api.Test
-    public void testCalcularArea() {
-        System.out.println("calcularArea");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.calcularArea();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
-
-    /**
-     * Test of calcularPerimetro method, of class Circulo.
-     */
-    @org.junit.jupiter.api.Test
-    public void testCalcularPerimetro() {
-        System.out.println("calcularPerimetro");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.calcularPerimetro();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
-
-    /**
-     * Test of getRadio method, of class Circulo.
-     */
-    @org.junit.jupiter.api.Test
+    // b) testGetRadio
+    @Test
     public void testGetRadio() {
-        System.out.println("getRadio");
-        Circulo instance = new Circulo();
-        double expResult = 0.0;
-        double result = instance.getRadio();
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
 
-    /**
-     * Test of setRadio method, of class Circulo.
-     */
-    @org.junit.jupiter.api.Test
-    public void testSetRadio() {
-        System.out.println("setRadio");
-        double radio = 0.0;
-        Circulo instance = new Circulo();
-        instance.setRadio(radio);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+        Circulo c = new Circulo(3.5); 
+        
 
-    /**
-     * Test of mostrarNombre method, of class Circulo.
-     */
-    @org.junit.jupiter.api.Test
-    public void testMostrarNombre() {
-        System.out.println("mostrarNombre");
-        Circulo instance = new Circulo();
-        instance.mostrarNombre();
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
-    }
+        double resultadoEsperado = 3.5;
+        double resultadoReal = c.getRadio();
+        
 
-    /**
-     * Test of mostrarRadio method, of class Circulo.
-     */
-    @org.junit.jupiter.api.Test
-    public void testMostrarRadio() {
-        System.out.println("mostrarRadio");
-        Circulo circulito = null;
-        double expResult = 0.0;
-        double result = Circulo.mostrarRadio(circulito);
-        assertEquals(expResult, result, 0);
-        // TODO review the generated test code and remove the default call to fail.
-        fail("The test case is a prototype.");
+        assertEquals(resultadoEsperado, resultadoReal, 0.0);
     }
+    
+    
     
 }
