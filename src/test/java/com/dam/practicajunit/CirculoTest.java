@@ -85,4 +85,16 @@ public class CirculoTest {
         assertEquals(esperado, real, 0.0);
     }
     
+    //e)metodo calcularPerimetro
+    @Test
+    public void testCalcularPerimetro() {
+
+        Circulo c = new Circulo(2.0);
+        
+        double esperado = 4 * Math.PI;
+        double real = c.calcularPerimetro();
+        
+        assertEquals(esperado, real, 0.01);
+    }
+    
 }
