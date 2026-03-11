@@ -110,4 +110,18 @@ public class CirculoTest {
 
         assertEquals(esperado, real);
     }
+    
+    //g) metodo mayorCirculo
+    @Test
+    public void testMayorCirculo() {
+
+        Circulo c1 = new Circulo(3.0);
+        Circulo c2 = new Circulo(5.0);
+        
+
+        Circulo esperado = c2;
+        Circulo real = c1.mayorCirculo(c1,c2);
+        
+        assertEquals(esperado, real);
+    }
 }
